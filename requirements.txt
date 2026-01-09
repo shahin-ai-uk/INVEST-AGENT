@@ -1,0 +1,8 @@
+langgraph
+langchain
+langchain-groq
+langchain-community
+yfinance
+duckduckgo-search
+ddgs
+dotenv
